@@ -225,5 +225,7 @@ __marimo__/
 # source data
 data/ 
 
-.db*
-.sqlite3
+*.db
+*.sqlite
+*.sqlite3
+
